@@ -6,11 +6,19 @@ Sensory adaptation in humans is the process of the sensory system changing its r
 
 
 (1)  Overview of sensory adaptation research base - Webster MA. Evolving concepts of sensory adaptation. F1000 Biol Rep. 2012;4:21. doi:10.3410/B4-21
+
 (2)  The BrainPort is able to improve the ability of blind subject to complete vision tests - Nau AC, Pintar C, Arnoldussen A, Fisher C. Acquisition of Visual Perception in Blind Adults Using the BrainPort Artificial Vision Device. Am J Occup Ther. 2015;69(1):6901290010p1‐6901290010p8. doi:10.5014/ajot.2015.011809
+
 (3)  The Brainport provides improvement in visual tasks for those of varying levels of visual impairment (with different causes) - Lee VK, Nau AC, Laymon C, Chan KC, Rosario BL, Fisher C. Successful tactile based visual sensory substitution use functions independently of visual pathway integrity. Front Hum Neurosci. 2014;8:291. Published 2014 May 13. doi:10.3389/fnhum.2014.00291
+
 (4)  The feelSpace belt, a belt which uses directed haptic feedback in association with an electrical compass, can cause adaptation which manifests in a better sense of direction/navigation - König SU, Schumann F, Keyser J, et al. Learning New Sensorimotor Contingencies: Effects of Long-Term Use of Sensory Augmentation on the Brain and Conscious Perception. PLoS One. 2016;11(12):e0166647. Published 2016 Dec 13. doi:10.1371/journal.pone.0166647
+
 (5)  Monkeys have shown their ability to adapt to artificial sensory information and complete relevant tasks with a higher success rate - Dadarlat MC, O'Doherty JE, Sabes PN. A learning-based approach to artificial sensory feedback leads to optimal integration. Nat Neurosci. 2015;18(1):138‐144. doi:10.1038/nn.3883
+
 (6)  Humans are able to adapt to artificial electrical stimulation of their nerves  - Graczyk EL, Delhaye BP, Schiefer MA, Bensmaia SJ, Tyler DJ. Sensory adaptation to electrical stimulation of the somatosensory nerves. J Neural Eng. 2018;15(4):046002. doi:10.1088/1741-2552/aab790
+
 (7)  Book which covers the basic functions of the semi-circular canals - Purves D, Augustine GJ, Fitzpatrick D, et al., editors. Neuroscience. 2nd edition. Sunderland (MA): Sinauer Associates; 2001. The Semicircular Canals.
+
 (8)  Vertigo has many causes, but vestibular impairment is one of them - Strupp M, Brandt T. Diagnosis and treatment of vertigo and dizziness. Dtsch Arztebl Int. 2008;105(10):173‐180. doi:10.3238/arztebl.2008.0173
+
 (9)  Parkison’s postural sway is the result of a few different impairments, some of which are related to sensory perception  - Park JH, Kang YJ, Horak FB. What Is Wrong with Balance in Parkinson's Disease?. J Mov Disord. 2015;8(3):109‐114. doi:10.14802/jmd.15018

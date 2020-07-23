@@ -1,0 +1,1 @@
+Hypothesis: The wearing of the SenseBorg belt over a weeklong period, for 12 hours every day, will result in a statistically significant improvement in Romberg test results (longer duration spent without falling).
